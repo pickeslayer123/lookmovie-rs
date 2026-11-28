@@ -1,6 +1,11 @@
 # lookmovie-rs
 
+[![CI](https://github.com/boblox670-glitch/lookmovie-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/boblox670-glitch/lookmovie-rs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A minimal, native desktop streaming client written in Rust.
+
+**Download:** [Latest Windows release](https://github.com/boblox670-glitch/lookmovie-rs/releases/latest)
 
 The UI is built with `egui`/`eframe`, HTTP with `reqwest`, catalog parsing with
 `scraper`, and playback with a dynamically loaded libmpv. It is Windows-first,
