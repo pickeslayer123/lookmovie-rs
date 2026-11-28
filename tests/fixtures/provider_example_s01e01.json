@@ -1,0 +1,61 @@
+{
+  "streams": [
+    {
+      "name": "Support the project",
+      "description": "Optional project support link.",
+      "url": ""
+    },
+    {
+      "name": "Example 4K",
+      "description": "[PixelDrain] [7.21 GB] Example.Show.S01E01.2160p.WEB-DL.DV.HDR.H.265.mkv\npixeldrain | Example",
+      "behaviorHints": { "videoSize": 7741678551 },
+      "url": "https://pixeldrain.example/api/file/example?download"
+    },
+    {
+      "name": "Example 4K",
+      "description": "[FSL] [7.21 GB] Example.Show.S01E01.2160p.WEB-DL.DV.HDR.H.265.mkv\nFSL | Example",
+      "behaviorHints": { "videoSize": 7741678551 },
+      "url": "https://cdn.example/hax/11111111111111111111111111111111?signature=example"
+    },
+    {
+      "name": "Example 4K",
+      "description": "[FSLv2] [7.25 GB] Example.Show.S01E01.2160p.WEB-DL.H.265.mkv\nFSLv2 | Example",
+      "behaviorHints": { "videoSize": 7784628224 },
+      "url": "https://cdn.example/hub/Example.Show.S01E01.2160p.mkv?signature=example"
+    },
+    {
+      "name": "Example 4K",
+      "description": "[FSL] [7.25 GB] Example.Show.S01E01.2160p.WEB-DL.H.265.mkv\nFSL | Example",
+      "behaviorHints": { "videoSize": 7784628224 },
+      "url": "https://cdn.example/hax/22222222222222222222222222222222?signature=example"
+    },
+    {
+      "name": "Example 1080p",
+      "description": "[FSL] [3.13 GB] Example.Show.S01E01.1080p.WEB-DL.DV.HDR.H.265.mkv\nFSL | Example",
+      "behaviorHints": { "videoSize": 3360811909 },
+      "url": "https://cdn.example/hax/33333333333333333333333333333333?signature=example"
+    },
+    {
+      "name": "Example 1080p",
+      "description": "[FSL] [1.33 GB] Example.Show.S01E01.1080p.WEB-DL.x264.mkv\nFSL | Example",
+      "behaviorHints": { "videoSize": 1424333658 },
+      "url": "https://cdn.example/hax/44444444444444444444444444444444?signature=example"
+    },
+    {
+      "name": "Example 720p",
+      "description": "[FSL] [607.95 MB] Example.Show.S01E01.720p.WEB-DL.x264.mkv\nFSL | Example",
+      "behaviorHints": { "videoSize": 637484405 },
+      "url": "https://cdn.example/hax/55555555555555555555555555555555?signature=example"
+    },
+    {
+      "name": "Example 1080p",
+      "description": "[HLS Stream] Instant example.",
+      "url": "https://cdn.example/stream/44444444444444444444444444444444"
+    },
+    {
+      "name": "Example 720p",
+      "description": "[10Gbps Download Only] Example.Show.S01E01.720p.WEB-DL.mkv",
+      "url": "https://cdn.example/download-only"
+    }
+  ]
+}

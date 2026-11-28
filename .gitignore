@@ -1,0 +1,11 @@
+/target
+/dist
+*.pdb
+*.dll
+*.lib
+*.exp
+*.ilk
+*.zip
+.vscode/
+.idea/
+Thumbs.db

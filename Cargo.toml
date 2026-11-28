@@ -1,0 +1,63 @@
+[package]
+name = "lookmovie-rs"
+version = "0.2.0"
+edition = "2021"
+authors = ["lookmovie-rs contributors"]
+description = "A minimal native desktop streaming client"
+license = "MIT"
+
+[[bin]]
+name = "lookmovie-rs"
+path = "src/main.rs"
+
+[dependencies]
+# UI
+eframe          = { version = "0.27", features = ["glow"] }
+egui            = "0.27"
+
+# Async runtime
+tokio           = { version = "1", features = ["full"] }
+
+# HTTP
+reqwest         = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "cookies"] }
+
+# HTML parsing
+scraper         = "0.19"
+
+# Serialization
+serde           = { version = "1", features = ["derive"] }
+serde_json      = "1"
+
+# Image decoding for posters
+image           = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+
+# Dynamic libmpv loading (no link-time dependency; mpv-2.dll / libmpv-2.dll
+# is loaded at runtime from beside the exe, PATH, or LMR_MPV_DLL).
+libloading      = "0.8"
+
+# Windows HWND extraction + child window used to embed libmpv's video output.
+raw-window-handle = "0.6"
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+# Utilities
+anyhow          = "1"
+once_cell       = "1"
+bytes           = "1"
+url             = "2"
+regex           = "1"
+tracing         = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[profile.release]
+opt-level     = 3
+lto           = true
+codegen-units = 1
+strip         = true
+
+[profile.dev]
+opt-level = 1   # fast enough to run, fast enough to compile

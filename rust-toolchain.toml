@@ -1,0 +1,5 @@
+[toolchain]
+# Windows build: MSVC is required for ring/rustls' C code. The machine's default
+# GNU toolchain has no gcc.exe, so this pin keeps plain `cargo build` working.
+channel = "stable-x86_64-pc-windows-msvc"
+components = ["rustfmt", "clippy"]
